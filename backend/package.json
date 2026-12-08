@@ -1,0 +1,17 @@
+{
+  "name": "campusloop-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "reset-db": "node src/db/reset.js",
+    "smoke-test": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

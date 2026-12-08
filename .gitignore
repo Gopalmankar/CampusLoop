@@ -1,0 +1,22 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# SQLite runtime database files
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# Dependencies and build outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log

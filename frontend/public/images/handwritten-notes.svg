@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#F0EDFF" />
+  <ellipse cx="192" cy="244" rx="116" ry="12" fill="#18243A" fill-opacity="0.08" />
+  <rect x="108" y="54" width="166" height="190" rx="8" fill="#DCD5FF" stroke="#D7D1FF" stroke-width="1.5" />
+  <rect x="116" y="60" width="152" height="178" rx="4" fill="#FFFFFF" />
+  <g stroke="#454568" stroke-width="2.2" stroke-linecap="round">
+    <path d="M102 74H122" /><path d="M102 94H122" /><path d="M102 114H122" />
+    <path d="M102 134H122" /><path d="M102 154H122" /><path d="M102 174H122" />
+    <path d="M102 194H122" /><path d="M102 214H122" />
+  </g>
+  <line x1="140" y1="60" x2="140" y2="238" stroke="#C9BFFF" stroke-width="1.4" />
+  <g stroke="#E2E4F0" stroke-width="1">
+    <line x1="126" y1="86" x2="256" y2="86" />
+    <line x1="126" y1="104" x2="256" y2="104" />
+    <line x1="126" y1="122" x2="256" y2="122" />
+    <line x1="126" y1="140" x2="256" y2="140" />
+    <line x1="126" y1="158" x2="256" y2="158" />
+    <line x1="126" y1="176" x2="256" y2="176" />
+    <line x1="126" y1="194" x2="256" y2="194" />
+    <line x1="126" y1="212" x2="256" y2="212" />
+  </g>
+  <rect x="148" y="75" width="74" height="5" rx="2.5" fill="#8B7CF6" />
+  <rect x="148" y="94" width="96" height="4" rx="2" fill="#7D8594" fill-opacity="0.7" />
+  <rect x="148" y="112" width="84" height="4" rx="2" fill="#7D8594" fill-opacity="0.55" />
+  <circle cx="198" cy="142" r="7" stroke="#6858D8" stroke-width="1.8" fill="#F0EDFF" />
+  <circle cx="172" cy="172" r="6" stroke="#252B50" stroke-width="1.6" fill="#FFFFFF" />
+  <circle cx="224" cy="172" r="6" stroke="#252B50" stroke-width="1.6" fill="#FFFFFF" />
+  <line x1="193" y1="148" x2="176" y2="166" stroke="#7D8594" stroke-width="1.4" />
+  <line x1="203" y1="148" x2="220" y2="166" stroke="#7D8594" stroke-width="1.4" />
+  <rect x="148" y="202" width="92" height="4" rx="2" fill="#7D8594" fill-opacity="0.65" />
+  <g transform="rotate(14 302 150)">
+    <rect x="296" y="76" width="11" height="134" rx="3" fill="#252B50" />
+    <rect x="296" y="76" width="11" height="22" rx="2" fill="#8B7CF6" />
+    <path d="M296 210L301.5 224L307 210H296Z" fill="#D7D1FF" />
+  </g>
+</svg>
